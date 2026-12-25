@@ -1,0 +1,7 @@
+sorted outputs, a,b <= 10^15 (md5):
+gpell  h22270 3c851fc11dc8fddf6b2d70133e32ee31 27358 pairs
+gen213 h22270 3c851fc11dc8fddf6b2d70133e32ee31 27358 pairs
+gpell  h66810 cab2ddc9fad22e1b013e4e0fd1f81f92 58300 pairs
+gen213 h66810 cab2ddc9fad22e1b013e4e0fd1f81f92 58300 pairs
+at 10^13: h22270 d77020e42c87c7aed5031d0936cae1ed (both), h66810 8c6b5e760b89fb308725c0b3058a5e19 (both)
+at 10^11 gen213 = verified sieve lists: h22270 a06e50871fdf00e7996da22e4d01c50c, h66810 9f6f0064a85b7d21f9498ccbdef44b17
